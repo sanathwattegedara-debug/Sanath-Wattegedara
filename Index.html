@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>සනත් වත්තේගෙදර | Sanath Wattegedara - නිල වෙබ් අඩවිය | Sri Lanka</title>
+
+    <!-- Google Search (SEO) & International Sri Lanka Identity Meta Tags -->
+    <meta name="description" content="Official website of Sanath Wattegedara (Wattegedara Sanath Hemantha Wimalasuriya) - Senior Executive Administrator, Former Chairman of ITRDA, SLFP Administrative Secretary, and CEO of Lak FM in Sri Lanka.">
+    <meta name="keywords" content="Sanath Wattegedara, Wattegedara Sanath Hemantha Wimalasuriya, Sri Lanka, Matale, SLFP, Lak FM, ITRDA, Sri Lankan Politics, Media Executive, සනත් වත්තේගෙදර, ශ්‍රී ලංකාව">
+    <meta name="author" content="Sanath Wattegedara - Sri Lanka">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="LK">
+    <meta name="geo.placename" content="Sri Lanka">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sanath Wattegedara - Sri Lanka">
+    <meta property="og:title" content="Sanath Wattegedara | Official Website — Sri Lanka">
+    <meta property="og:description" content="Official website of Sanath Wattegedara in Sri Lanka. Senior Executive Administrator, Political & Media Strategy Specialist.">
+    <meta property="og:locale" content="si_LK">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0b2545; 
+            --accent-color: #800e13;  
+            --gold-color: #c59b27;
+            --light-bg: #fdfbf7;      
+            --text-dark: #2b2d42;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Sans Sinhala', 'Poppins', sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.8;
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+        }
+
+        /* Language Toggle Logic */
+        body.lang-si .en { display: none !important; }
+        body.lang-en .si { display: none !important; }
+
+        /* Navigation Bar */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            border-bottom: 3px solid var(--gold-color);
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--gold-color);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #f8f9fa;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold-color);
+        }
+
+        /* Language Switcher Buttons */
+        .lang-switch {
+            display: flex;
+            gap: 5px;
+            background: rgba(255,255,255,0.15);
+            padding: 4px;
+            border-radius: 6px;
+        }
+
+        .lang-btn {
+            border: none;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            background: transparent;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .lang-btn.active {
+            background: var(--gold-color);
+            color: var(--primary-color);
+        }
+
+        /* 01. Sri Lanka Identity & Live Time Badge (Hours & Minutes Only) */
+        .sl-live-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid var(--gold-color);
+            color: #ffffff;
+            padding: 5px 13px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .sl-live-badge .sl-country {
+            color: #f4c430;
+            font-weight: 700;
+        }
+
+        .sl-live-badge .sl-divider {
+            opacity: 0.5;
+        }
+
+        #sl-clock {
+            font-variant-numeric: tabular-nums;
+            color: #ffffff;
+            font-family: 'Poppins', 'Noto Sans Sinhala', sans-serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #4a0e17 0%, #2b080d 100%);
+            color: white;
+            padding: 60px 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 32px;
+        }
+
+        .hero-text {
+            flex: 1.55;
+            min-width: 320px;
+        }
+
+        .hero-badge {
+            background-color: var(--gold-color);
+            color: var(--primary-color);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .hero-text h1 {
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.02rem;
+            margin-bottom: 20px;
+            color: #f0ebd8;
+        }
+
+        .btn {
+            background-color: var(--gold-color);
+            color: var(--primary-color);
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background-color: #d4a373;
+        }
+
+        /* Side-by-Side Equal Windows Row (විශේෂ පුවත් වමේ + රතු ලකුණු කළ ස්ථානයේ ගී නිර්මාණ කවුළුව) */
+        .hero-widgets-row {
+            margin-top: 25px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(260px, 360px));
+            align-items: start;
+            gap: 28px;
+            width: 100%;
+        }
+
+        /* News Update & Gee Nirmana Exact Same Dimensions */
+        .hero-news-container {
+            width: 100%;
+            max-width: 360px;
+            background: #ffffff;
+            border: 2px solid var(--gold-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .news-widget-header {
+            background: var(--accent-color);
+            color: white;
+            padding: 6px 12px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .news-video-frame {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            background: #000000;
+        }
+
+        .news-video-frame iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Song selector bar inside Gee Nirmana window (compact so height matches News window) */
+        .song-selector-bar {
+            background: #fdfbf7;
+            border-top: 1px solid #e5e7eb;
+            padding: 3px 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            max-height: 30px;
+        }
+
+        .song-select-dropdown {
+            flex: 1;
+            min-width: 0;
+            padding: 3px 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            outline: none;
+            cursor: pointer;
+        }
+
+        /* 02. Full-Width White Box Live News Scroller Below News Updates Window */
+        .full-live-news-bar {
+            width: 100%;
+            flex-basis: 100%;
+            background: #ffffff;
+            color: var(--text-dark);
+            border: 2px solid var(--gold-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+            margin-top: 10px;
+        }
+
+        .live-scroller-row {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .live-scroller-label {
+            background: var(--accent-color);
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 10px 16px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            z-index: 2;
+        }
+
+        .live-scroller-track {
+            flex: 1;
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 9px 14px;
+            background: #ffffff;
+        }
+
+        .live-scroller-text {
+            display: inline-block;
+            padding-left: 100%;
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            animation: scrollNewsTicker 22s linear infinite;
+        }
+
+        .live-scroller-text:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollNewsTicker {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-200%);
+            }
+        }
+
+        .live-news-editor {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 14px;
+            background: #f8fafc;
+            flex-wrap: wrap;
+        }
+
+        .live-news-input {
+            flex: 1;
+            min-width: 220px;
+            padding: 7px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            background: #ffffff;
+            outline: none;
+        }
+
+        .live-news-input:focus {
+            border-color: var(--primary-color);
+        }
+
+        .live-news-btn {
+            background: var(--primary-color);
+            color: #ffffff;
+            border: none;
+            padding: 7px 16px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: 0.25s;
+        }
+
+        .live-news-btn:hover {
+            background: var(--accent-color);
+        }
+
+        /* Rotating Profile Picture Slider */
+        .hero-image {
+            flex: 0.85;
+            min-width: 280px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-slider {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            height: 510px;
+            border-radius: 12px;
+            border: 4px solid var(--gold-color);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            overflow: hidden;
+            background: #2b080d;
+        }
+
+        .profile-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .profile-slide.active {
+            opacity: 1;
+        }
+
+        section {
+            padding: 70px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .section-line {
+            width: 70px;
+            height: 4px;
+            background-color: var(--gold-color);
+            margin: 0 auto 40px auto;
+            border-radius: 2px;
+        }
+
+        .about-bg {
+            background-color: #ffffff;
+        }
+
+        .about-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 1.02rem;
+            text-align: justify;
+        }
+
+        .about-content h3 {
+            color: var(--primary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .about-content ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .about-content li {
+            margin-bottom: 8px;
+        }
+
+        .manifesto-box {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            border-left: 6px solid var(--primary-color);
+            border-top: 1px solid #eee;
+        }
+
+        .manifesto-quote {
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .policy-card {
+            background: var(--light-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #eae0d0;
+        }
+
+        .policy-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 1.15rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Media Articles Cards */
+        .media-card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--gold-color);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            border-top: 1px solid #eee;
+            border-right: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease;
+        }
+
+        .media-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .media-source {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+        }
+
+        .media-card h4 {
+            color: var(--primary-color);
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .media-card p {
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+            color: var(--text-dark);
+        }
+
+        .media-link {
+            color: var(--primary-color);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.9rem;
+            border-bottom: 2px solid var(--gold-color);
+            padding-bottom: 2px;
+            align-self: flex-start;
+        }
+
+        .media-link:hover {
+            color: var(--accent-color);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-box {
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        footer {
+            background-color: #2b080d;
+            color: #adb5bd;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            border-top: 3px solid var(--gold-color);
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .hero-text h1 { font-size: 2rem; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .hero-widgets-row { grid-template-columns: 1fr; gap: 20px; }
+            .hero-news-container { max-width: 100%; }
+        }
+    </style>
+</head>
+<body class="lang-si">
+
+    <!-- 1. ඉහළ මෙනුව -->
+    <header>
+        <div class="logo">
+            <span class="si">සනත් <span>වත්තේගෙදර</span> • ශ්‍රී ලංකාව</span>
+            <span class="en">Sanath <span>Wattegedara</span> • Sri Lanka</span>
+        </div>
+        <div class="nav-container">
+            <nav>
+                <a href="#home"><span class="si">මුල් පිටුව</span><span class="en">Home</span></a>
+                <a href="#about"><span class="si">පැතිකඩ</span><span class="en">Profile</span></a>
+                <a href="#manifesto"><span class="si">තේමාව</span><span class="en">Vision</span></a>
+                <a href="#gallery"><span class="si">ඡායාරූප</span><span class="en">Gallery</span></a>
+                <a href="#media"><span class="si">මාධ්‍ය වාර්තා</span><span class="en">Media</span></a>
+                <a href="#videos"><span class="si">වීඩියෝ</span><span class="en">Videos</span></a>
+                <a href="#contact"><span class="si">අමතන්න</span><span class="en">Contact</span></a>
+            </nav>
+            <div class="lang-switch">
+                <button class="lang-btn active" id="btn-si" onclick="setLanguage('si')">සිංහල</button>
+                <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+            </div>
+            <!-- 01. English බොත්තමට දකුණින් සජීවී ශ්‍රී ලංකා වේලාව (පැය සහ මිනිත්තු පමණක්) -->
+            <div class="sl-live-badge" title="Sri Lanka Standard Time (UTC+5:30)">
+                <span>🇱🇰</span>
+                <span class="sl-country">Sri Lanka</span>
+                <span class="sl-divider">|</span>
+                <span id="sl-clock">00:00 AM (SLST)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. ප්‍රධාන පිටුව (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <span class="hero-badge">
+                <span class="si">ජ්‍යෙෂ්ඨ විධායක පරිපාලක | දේශපාලන සහ මාධ්‍ය උපායමාර්ගික විශේෂඥ | ශ්‍රී ලංකාව</span>
+                <span class="en">Senior Executive Administrator | Political & Media Strategy Specialist | Sri Lanka</span>
+            </span>
+            <h1>
+                <span class="si">සනත් වත්තේගෙදර<br><span style="font-size: 1.3rem; font-weight: 400; color: #f0ebd8;">(වත්තේගෙදර සනත් හේමන්ත විමලසූරිය • ශ්‍රී ලංකාව)</span></span>
+                <span class="en">Sanath Wattegedara<br><span style="font-size: 1.3rem; font-weight: 400; color: #f0ebd8;">(Wattegedara Sanath Hemantha Wimalasuriya • Sri Lanka)</span></span>
+            </h1>
+            <p>
+                <span class="si">ජාතික මාධ්‍ය ක්ෂේත්‍රයේ දශක දෙකකට අධික ඉහළ කළමනාකරණ අත්දැකීම් සහ රාජ්‍ය පරිපාලන පුළුල් නායකත්වයක් සහිත, ශ්‍රී ලංකාවේ ජනතා සේවය මුල් කරගත් ප්‍රායෝගික දේශපාලන නායකත්වය.</span>
+                <span class="en">A pragmatic political leader dedicated to public service in Sri Lanka, backed by over two decades of senior executive management experience in national media and extensive leadership in public administration.</span>
+            </p>
+            <a href="#contact" class="btn">
+                <span class="si">සම්බන්ධ වන්න</span>
+                <span class="en">Get in Touch</span>
+            </a>
+
+            <!-- සමාන දිග පළල ඇති කවුළු දෙක (ඉඩක් ඉතිරිකර සමගාමීව) -->
+            <div class="hero-widgets-row">
+
+                <!-- 1. විශේෂ පුවත් කවුළුව -->
+                <div class="hero-news-container" id="news-widget">
+                    <div class="news-widget-header">
+                        <span>
+                            <span class="si">විශේෂ පුවත්</span>
+                            <span class="en">News Updates</span>
+                        </span>
+                        <span>🇱🇰 Sri Lanka</span>
+                    </div>
+                    <div class="news-video-frame">
+                        <iframe id="news-player-frame" src="https://www.youtube.com/embed/u9vX0AQrmU4" title="News Updates" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <!-- 2. ගී නිර්මාණ කවුළුව (විශේෂ පුවත් කවුළුවට සමාන දිග පළල සහිතව, ඉඩක් ඉතිරිකර) -->
+                <div class="hero-news-container" id="songs-widget">
+                    <div class="news-widget-header">
+                        <span>
+                            <span class="si">ගී නිර්මාණ</span>
+                            <span class="en">Original Songs</span>
+                        </span>
+                        <span>🇱🇰 Sri Lanka</span>
+                    </div>
+                    <div class="news-video-frame">
+                        <iframe id="song-player-frame" src="https://www.youtube.com/embed/6G_gIXDW7Jk" title="ගී නිර්මාණ - Original Songs" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="song-selector-bar">
+                        <select id="song-selector" class="song-select-dropdown" onchange="changeSongFromDropdown(this.value)" aria-label="Select Song">
+                            <option value="6G_gIXDW7Jk">තිමිර පට බිඳගෙන නව ගමනක ඇරඹුම</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ඡායාරූප Slider කොටස -->
+        <div class="hero-image">
+            <div class="profile-slider">
+                <img src="photo1.jpg" class="profile-slide active" alt="Sanath Wattegedara 1 - Sri Lanka">
+                <img src="photo2.jpg" class="profile-slide" alt="Sanath Wattegedara 2 - Sri Lanka"> 
+                <img src="photo3.jpg" class="profile-slide" alt="Sanath Wattegedara 3 - Sri Lanka">
+                <img src="photo4.jpg" class="profile-slide" alt="Sanath Wattegedara 4 - Sri Lanka">
+                <img src="photo5.jpg" class="profile-slide" alt="Sanath Wattegedara 5 - Sri Lanka">
+                <img src="photo6.jpg" class="profile-slide" alt="Sanath Wattegedara 6 - Sri Lanka">
+                <img src="photo7.jpg" class="profile-slide" alt="Sanath Wattegedara 7 - Sri Lanka">
+            </div>
+        </div>
+
+        <!-- 02. "විශේෂ පුවත් / News Updates" කවුළුවට යටින් ඒ කොනේ සිට අනෙක් කොන දක්වා (White Box) සජීවී Scroller එක -->
+        <div class="full-live-news-bar">
+            <div class="live-scroller-row">
+                <div class="live-scroller-label">
+                    <span>●</span>
+                    <span class="si">සජීවී පුවත්</span>
+                    <span class="en">LIVE NEWS</span>
+                </div>
+                <div class="live-scroller-track">
+                    <span class="live-scroller-text si" id="live-scroller-si">
+                        ★ ශ්‍රී ලංකාවේ නවතම පුවත් — බලාපොරොත්තුවන්න. ★   ශ්‍රී ලංකාවේ නවතම පුවත් — බලාපොරොත්තුවන්න. ★ ශ්‍රී ලංකාවේ නවතම පුවත් — බලාපොරොත්තුවන්න. ★ ශ්‍රී ලංකාවේ නවතම පුවත් — බලාපොරොත්තුවන්න. ★
+                    </span>
+                    <span class="live-scroller-text en" id="live-scroller-en">
+                        ★ WAIT Latest News from Sri Lanka ★ WAIT Latest News from Sri Lanka ★ WAIT Latest News from Sri Lanka ★ WAIT Latest News from Sri Lanka ★
+                    </span>
+                </div>
+            </div>
+
+            <!-- Sinhala Live News Type Box -->
+            <div class="live-news-editor si">
+                <input type="text" id="live-input-si" class="live-news-input" placeholder="සිංහලෙන් සජීවී පුවත මෙහි ටයිප් කරන්න...">
+                <button type="button" class="live-news-btn" onclick="updateLiveScroller('si')">Scroller එකට යවන්න</button>
+            </div>
+
+            <!-- English Live News Type Box -->
+            <div class="live-news-editor en">
+                <input type="text" id="live-input-en" class="live-news-input" placeholder="Type live news in English here...">
+                <button type="button" class="live-news-btn" onclick="updateLiveScroller('en')">Update Scroller</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. නායකත්ව පසුබිම (About Section) -->
+    <section id="about" class="about-bg">
+        <h2 class="section-title">
+            <span class="si">නායකත්ව පසුබිම</span>
+            <span class="en">Leadership Profile</span>
+        </h2>
+        <div class="section-line"></div>
+        <div class="about-content">
+            <div class="si">
+                <p>මහනුවර ධර්මරාජ විද්‍යාලයේ ආදි ශිෂ්‍යයකු වන සනත් වත්තේගෙදර මහතා, පාසල් සමයේදී විද්‍යාලීය ක්‍රිකට් කණ්ඩායම නියෝජනය සහ <strong>ප්‍රධාන ශිෂ්‍ය නායකයා (Head Prefect)</strong> ලෙස කටයුතු කරමින් මූලික අවධියේදීම විශිෂ්ට නායකත්ව ගුණාංග පෙන්නුම් කළ අයෙකි. අනතුරුව ශ්‍රී ජයවර්ධනපුර විශ්වවිද්‍යාලයෙන් ජනසන්නිවේදනය සහ මාධ්‍ය අධ්‍යයනය පිළිබඳ උපාධියක් ලබා ශ්‍රී ලාංකීය මාධ්‍ය ක්ෂේත්‍රයේ, ජාතික දේශපාලන ක්ෂේත්‍රයේ සහ රාජ්‍ය පරිපාලන ක්ෂේත්‍රය තුළ වසර ගණනාවක පුළුල් අත්දැකීම් සහිත ජ්‍යෙෂ්ඨ විධායක පරිපාලකයෙකි. ශ්‍රී ලංකා නිදහස් පක්ෂයේ (SLFP) ප්‍රධාන පරිපාලන ලේකම්වරයා සහ අමාත්‍යාංශ මාධ්‍ය ලේකම්වරයා ලෙස දීර්ඝ කාලයක් කටයුතු කර ඇති අතර, පක්ෂයේ අභ්‍යන්තර පරිපාලනය, සංවිධාන ව්‍යුහය යාවත්කාලීන කිරීම සහ ජනමාධ්‍ය සන්නිවේදන ක්‍රියාවලිය මෙහෙයවීමේදී කැපී පෙනෙන කාර්යභාරයක් ඉටු කර ඇත.</p>
+                
+                <h3>ආයතනික සහ මාධ්‍ය ක්ෂේත්‍රයේ අත්දැකීම්</h3>
+                <p>ශ්‍රී ලංකාවේ ප්‍රධාන පෙළේ පෞද්ගලික මාධ්‍ය ආයතන රැසක ඉහළ විධායක තනතුරු හොබවා ඇත.</p>
+                <ul>
+                    <li><strong>MTV/MBC නාලිකා ජාලයේ (සිරස FM, YES FM, ශක්ති FM සහ MTV)</strong> ජ්‍යෙෂ්ඨ විධායකවරයෙකු ලෙස වසර 4කට අධික කාලයක් කටයුතු කර ඇත.</li>
+                    <li><strong>ආසියානු මාධ්‍යජාලයේ (Hiru FM, Sha FM, Sun FM, Gold FM, Sooriyan FM සහ Hiru TV)</strong> නියෝජ්‍ය සාමාන්‍යාධිකාරීවරයා (AGM) ලෙස වසර 14ක් පුරා සේවය කර ඇත.</li>
+                    <li>වර්තමානයේදී <strong>Lak FM</strong> ගුවන් විදුලි මාධ්‍යජාලයේ ප්‍රධාන විධායක නිලධාරියා (CEO) ලෙස කටයුතු කරයි.</li>
+                </ul>
+
+                <h3>දේශපාලන සහ රාජ්‍ය පරිපාලන සේවය</h3>
+                <p>ජාතික දේශපාලනය තුළ ශ්‍රී ලංකා නිදහස් පක්ෂයේ (SLFP) <strong>පරිපාලන ලේකම්වරයා</strong> ලෙස පක්ෂ මූලස්ථානය, පක්ෂයේ ජාතික මට්ටමේ තීරණ ගැනීමේ ක්‍රියාවලිය, වෘත්තීය සමිති සම්බන්ධීකරණය, ප්‍රාදේශීය සංවිධායකවරුන් හා පාක්ෂිකයන් අතර මනා සන්නිවේදනයක් පවත්වා ගැනීම මෙන්ම ජාතික නායකත්වය සහ මාධ්‍ය අතර ඵලදායී පාලමක් ලෙස කටයුතු කිරීම සම්බන්ධයෙන් ඔහු ප්‍රසිද්ධියක් උසුලයි. තවද:</p>
+                <ul>
+                    <li>තොරතුරු තාක්ෂණ සම්පත් සංවර්ධන අධිකාරියේ (ITRDA) සභාපතිවරයා ලෙස,</li>
+                    <li>විදුලිබල, බලශක්ති සහ ප්‍රවාහන අමාත්‍යාංශයේ මෙන්ම බතික්, අත්යන්ත්‍ර සහ දේශීය ඇඟලුම් නිෂ්පාදන අමාත්‍යාංශයේ මහජන සම්බන්ධතා සහ වෘත්තීය සමිති සහකාර ලේකම්වරයා ලෙස,</li>
+                    <li>සමාජ සේවා අමාත්‍යාංශයේ සහ විශේෂ ව්‍යාපෘති අමාත්‍යාංශයේ මාධ්‍ය ලේකම්වරයා ලෙස රාජ්‍ය සේවයේ පුළුල් අත්දැකීම් ලබා ඇත.</li>
+                </ul>
+
+                <h3>සමාජ සේවා සහ ජාත්‍යන්තර දායකත්වය</h3>
+                <p>2013 වසරේ සිට ජපානයේ <strong>Asian People's Welfare & Education Foundation</strong> ආයතනයේ ශ්‍රී ලංකා නියෝජිතයා (Country Representative) ලෙස ස්වේච්ඡාවෙන් කටයුතු කරමින් මෙරට මානවවාදී සහ අධ්‍යාපනික සුබසාධන ව්‍යාපෘති රැසක් ක්‍රියාත්මක කිරීමට මූලික වී ඇත. තවද, <strong>මාතලේ දිස්ත්‍රික්කය</strong> නියෝජනය කරමින් පසුගිය පාර්ලිමේන්තු මැතිවරණයේ පාර්ලිමේන්තු අපේක්ෂකයෙකු ලෙස (නිල නාමය: <em>වත්තේගෙදර සනත් හේමන්ත විමලසූරිය</em>) ඉදිරිපත්ව ඇත.</p>
+            </div>
+
+            <!-- English Profile Content -->
+            <div class="en">
+                <p>As an alumnus of Dharmaraja College, Kandy—where he represented the school cricket team and served as the <strong>Head Prefect</strong>—and holding a degree in Mass Communication and Media Studies from the University of Sri Jayewardenepura, Sanath Wattegedara is a senior executive administrator with extensive experience across Sri Lanka’s national media, political, and public administration spheres. Having served as the Administrative Secretary of the Sri Lanka Freedom Party (SLFP) and Ministerial Media Secretary, he has played a pivotal role in internal party administration, organizational restructuring, and national media communications.</p>
+                
+                <h3>Corporate & Media Leadership</h3>
+                <p>He has held top executive positions across major private media networks in Sri Lanka:</p>
+                <ul>
+                    <li>Served as a Senior Executive at <strong>MTV/MBC Channels (Sirasa FM, YES FM, Shakthi FM, and MTV)</strong> for over four years.</li>
+                    <li>Served as the Assistant General Manager (AGM) at <strong>Asia Broadcasting Corporation (Hiru FM, Sha FM, Sun FM, Gold FM, Sooriyan FM, and Hiru TV)</strong> for 14 years.</li>
+                    <li>Currently functions as the Chief Executive Officer (CEO) of <strong>Lak FM</strong> Broadcasting Network.</li>
+                </ul>
+
+                <h3>Political & Public Administration Service</h3>
+                <p>As the <strong>Administrative Secretary of the Sri Lanka Freedom Party (SLFP)</strong>, he oversees party headquarters operations, national decision-making coordination, trade union workflows, and acts as a vital bridge between national leadership and the media. Furthermore, he has served as:</p>
+                <ul>
+                    <li>Chairman of the Information Technology Resource Development Authority (ITRDA).</li>
+                    <li>Assistant Secretary (Public Relations & Trade Unions) for the Ministry of Power, Energy, and Transport, and the Ministry of Batik, Handloom, and Local Apparel Products.</li>
+                    <li>Media Secretary for the Ministry of Social Services and the Ministry of Special Projects.</li>
+                </ul>
+
+                <h3>Social Welfare & International Contribution</h3>
+                <p>Since 2013, he has voluntarily served as the Country Representative for the <strong>Asian People's Welfare & Education Foundation (Japan)</strong>, spearheading humanitarian and educational welfare initiatives across Sri Lanka. He also contested as a parliamentary candidate representing the <strong>Matale District</strong> under his official legal name, <em>Wattegedara Sanath Hemantha Wimalasuriya</em>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. සංවර්ධන දැක්ම සහ ප්‍රතිපත්තිය (Vision & Manifesto) -->
+    <section id="manifesto" style="background-color: var(--light-bg);">
+        <h2 class="section-title">
+            <span class="si">ජනතා දේශපාලනයේ ප්‍රායෝගික නායකත්වය</span>
+            <span class="en">Pragmatic Leadership in People's Politics</span>
+        </h2>
+        <div class="section-line"></div>
+        <div class="manifesto-box">
+            <div class="manifesto-quote">
+                <span class="si">"හිස් පොරොන්දුවලින් තොර, ජනතාවගේ දහඩියට සහ අභිමානයට ගරු කරන — විනිවිදභාවයෙන් යුත් කාර්යක්ෂම ජාතික සංවර්ධන වැඩපිළිවෙළක්."</span>
+                <span class="en">"Beyond empty promises—a transparent and efficient national development program that respects the hard work and dignity of the people."</span>
+            </div>
+            <p style="text-align: justify; margin-bottom: 25px;">
+                <span class="si">දේශපාලනය යනු හුදු වචන හුවමාරුවක් නොව, සමස්ත රටේම ජීවන යථාර්ථය වෙනස් කිරීම සඳහා ක්‍රියාත්මක වන ප්‍රායෝගික යාන්ත්‍රණයකි. ජාතික මට්ටමේ මාධ්‍ය කළමනාකරණයේ සහ රාජ්‍ය පරිපාලනයේ අත්දැකීම් සමඟින්, අපේ මාතෘභූමියේ අනාගතය වෙනුවෙන් ප්‍රධාන ප්‍රතිපත්ති කුළුණු මත පදනම් වූ ජාතික වැඩපිළිවෙළක් ක්‍රියාත්මක කළ යුතුයි.</span>
+                <span class="en">Politics is not merely an exchange of words, but a practical mechanism to transform the living reality of the entire nation. Combining decades of experience in national media management and public administration, we must implement a national policy built on key developmental pillars for the future of our motherland.</span>
+            </p>
+
+            <div class="grid-2">
+                <div class="policy-card">
+                    <h4><span class="si">1. කෘෂිකාර්මික හා ග්‍රාමීය ආර්ථිකය</span><span class="en">1. Agricultural & Rural Economy</span></h4>
+                    <p>
+                        <span class="si">මෙරට ගොවි ජනතාවට අවශ්‍ය නවීන තාක්ෂණික අත්වැල, තිරසාර වාරිමාර්ග සහ අස්වැන්න සඳහා ජාතික හා ජාත්‍යන්තර මට්ටමින් නිසි වෙළඳපොළ වටිනාකමක් ලබා දීම හරහා ආර්ථිකය ශක්තිමත් කිරීම.</span>
+                        <span class="en">Strengthening the rural economy by equipping local farmers with modern technology, sustainable irrigation, and fair national and international market value for their harvest.</span>
+                    </p>
+                </div>
+                <div class="policy-card">
+                    <h4><span class="si">2. තරුණ රැකියා සහ ව්‍යවසායකත්වය</span><span class="en">2. Youth Employment & Entrepreneurship</span></h4>
+                    <p>
+                        <span class="si">ITRDA සභාපති අත්දැකීම් සමග මුසු කරමින්, දිවයින පුරා තරුණ තරුණියන් සඳහා නවීන තාක්ෂණික පුහුණු මධ්‍යස්ථාන, ඩිජිටල් රැකියා අවස්ථා සහ සුළු/මධ්‍ය පරිමාණ ව්‍යාපාරිකයන්ට සහය ලබා දීම.</span>
+                        <span class="en">Leveraging prior ITRDA chairmanship experience to establish modern IT training hubs, digital employment opportunities, and support for SME entrepreneurs across the island.</span>
+                    </p>
+                </div>
+                <div class="policy-card">
+                    <h4><span class="si">3. දේශීය කර්මාන්ත සහ අපනයන ආර්ථිකය</span><span class="en">3. Local Industries & Export Economy</span></h4>
+                    <p>
+                        <span class="si">රටේ අමුද්‍රව්‍ය උපයෝගී කරගෙන නව කර්මාන්තශාලා බිහි කරමින් දේශීය නිෂ්පාදන නංවාලීම සහ රටට විදේශ විනිමය ගෙන එන ස්ථාවර ආර්ථික ඉපැයීම් මාර්ගයක් ඇති කිරීම.</span>
+                        <span class="en">Establishing new factories utilizing domestic raw materials to boost local manufacturing and create sustainable foreign exchange revenue streams through exports.</span>
+                    </p>
+                </div>
+                <div class="policy-card">
+                    <h4><span class="si">4. ගුණාත්මක අධ්‍යාපනය සහ සෞඛ්‍යය</span><span class="en">4. Quality Education & Healthcare</span></h4>
+                    <p>
+                        <span class="si">දිවයිනේ සියලුම පාසල්වල භෞතික හා ඩිජිටල් සම්පත් සංවර්ධනය කරමින් සමබර අධ්‍යාපන අවස්ථා සැපයීම සහ ජාත්‍යන්තර සුබසාධන ජාල හරහා සෞඛ්‍ය සේවා මට්ටම නංවාලීම.</span>
+                        <span class="en">Providing equitable education by upgrading physical and digital infrastructure in all schools, while enhancing healthcare standards through international welfare partnerships.</span>
+                    </p>
+                </div>
+                <div class="policy-card" style="grid-column: 1 / -1;">
+                    <h4><span class="si">5. විනිවිද පෙනෙන ජනතා පාලනයක්</span><span class="en">5. Transparent & Accountable Governance</span></h4>
+                    <p>
+                        <span class="si">මහජන මුදල් අවභාවිතයෙන් තොරව පූර්ණ විනිවිදභාවයකින් යුතුව ජාතික සංවර්ධන ව්‍යාපෘති ක්‍රියාත්මක කිරීම සහ ජනතාව සමඟ නිරන්තරයෙන් ගැවසෙන සෘජු සම්බන්ධතා යාන්ත්‍රණයක් පවත්වාගෙන යාම.</span>
+                        <span class="en">Executing national development projects with zero corruption and complete transparency, backed by a direct public coordination mechanism accessible to citizens year-round.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ඡායාරූප ගැලරිය (Photo Gallery) -->
+    <section id="gallery" class="about-bg">
+        <h2 class="section-title">
+            <span class="si">ගැලරිය</span>
+            <span class="en">Gallery</span>
+        </h2>
+        <div class="section-line"></div>
+        <div class="grid-3">
+            <div class="card"><img src="gallery1.jpg" alt="ඡායාරූප 1"></div>
+            <div class="card"><img src="gallery2.jpg" alt="ඡායාරූප 2"></div>
+            <div class="card"><img src="gallery3.jpg" alt="ඡායාරූප 3"></div>
+            <div class="card"><img src="gallery4.jpg" alt="ඡායාරූප 4"></div>
+            <div class="card"><img src="gallery5.jpg" alt="ඡායාරූප 5"></div>
+            <div class="card"><img src="gallery6.jpg" alt="ඡායාරූප 6"></div>
+            <div class="card"><img src="gallery7.jpg" alt="ඡායාරූප 7"></div>
+            <div class="card"><img src="gallery8.jpg" alt="ඡායාරූප 8"></div>
+            <div class="card"><img src="gallery9.jpg" alt="ඡායාරූප 9"></div>
+            <div class="card"><img src="gallery10.jpg" alt="ඡායාරූප 10"></div>
+            <div class="card"><img src="gallery11.jpg" alt="ඡායාරූප 11"></div>
+            <div class="card"><img src="gallery12.jpg" alt="ඡායාරූප 12"></div>
+            <div class="card"><img src="gallery13.jpg" alt="ඡායාරූප 13"></div>
+            <div class="card"><img src="gallery14.jpg" alt="ඡායාරූප 14"></div>
+            <div class="card"><img src="gallery15.jpg" alt="ඡායාරූප 15"></div>
+            <div class="card"><img src="gallery16.jpg" alt="ඡායාරූප 16"></div>
+            <div class="card"><img src="gallery17.jpg" alt="ඡායාරූප 17"></div>
+            <div class="card"><img src="gallery18.jpg" alt="ඡායාරූප 18"></div>
+            <div class="card"><img src="gallery19.jpg" alt="ඡායාරූප 19"></div>
+            <div class="card"><img src="gallery20.jpg" alt="ඡායාරූප 20"></div>
+            <div class="card"><img src="gallery21.jpg" alt="ඡායාරූප 21"></div>
+            <div class="card"><img src="gallery22.jpg" alt="ඡායාරූප 22"></div>
+            <div class="card"><img src="gallery23.jpg" alt="ඡායාරූප 23"></div>
+            <div class="card"><img src="gallery24.jpg" alt="ඡායාරූප 24"></div>
+            <div class="card"><img src="gallery25.jpg" alt="ඡායාරූප 25"></div>
+            <div class="card"><img src="gallery26.jpg" alt="ඡායාරූප 26"></div>
+            <div class="card"><img src="gallery28.jpg" alt="ඡායාරූප 28"></div>
+            <div class="card"><img src="gallery29.jpg" alt="ඡායාරූප 29"></div>
+            <div class="card"><img src="gallery30.jpg" alt="ඡායාරූප 30"></div>
+            <div class="card"><img src="gallery31.jpg" alt="ඡායාරූප 31"></div>
+            <div class="card"><img src="gallery32.jpg" alt="ඡායාරූප 32"></div>
+            <div class="card"><img src="gallery33.jpg" alt="ඡායාරූප 33"></div>
+            <div class="card"><img src="gallery34.jpg" alt="ඡායාරූප 34"></div>
+            <div class="card"><img src="gallery35.jpg" alt="ඡායාරූප 35"></div>
+        </div>
+    </section>
+
+    <!-- 6. මාධ්‍ය වාර්තා සහ පුවත් ලිපි (Media Coverage & Articles Section) -->
+    <section id="media" style="background-color: var(--light-bg);">
+        <h2 class="section-title">
+            <span class="si">මාධ්‍ය වාර්තා සහ පුවත් ලිපි</span>
+            <span class="en">Media Coverage & Articles</span>
+        </h2>
+        <div class="section-line"></div>
+        <div class="grid-3">
+            <!-- ලිපිය 1 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">adaderana.lk / 2021.05.01</span>
+                        <span class="en">Themorning.lk / 2021.04.29</span>
+                    </div>
+                    <h4>
+                        <span class="si">පක්ෂ කිහිපයක් Online ඔස්සේ මැයි දිනය සමරයි.</span>
+                        <span class="en">UNP plans physical May Day rally</span>
+                    </h4>
+                    <p>
+                        <span class="si">ශ්‍රීලනිපයේ වෘත්තීය සමිති 300 සහභාගීත්වයෙන් Online ඔස්සේ මැයි දිනය සමරයි.</span>
+                        <span class="en">We are also hoping to hand over 21 proposals related to the country during our electronic rally.</span>
+                    </p>
+                </div>
+
+                <a href="https://sinhala.adaderana.lk/news/152118" target="_blank" rel="noopener noreferrer" class="media-link si">
+                    ලිපිය කියවන්න →
+                </a>
+
+                <a href="https://www.themorning.lk/articles/132623" target="_blank" rel="noopener noreferrer" class="media-link en">
+                    Read Article →
+                </a>
+            </div>       
+
+            <!-- ලිපිය 2 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">News1st.lk / 2020.11.27</span>
+                        <span class="en">News1st.lk / 2020.11.27</span>
+                    </div>
+                    <h4>
+                        <span class="si">ශ්‍රීලනිපයේ ප්‍රතිසංවිධානය අරඹමින් නව පාලක ලේකම්වරයෙක් පත් කෙරේ</span>
+                        <span class="en">SLFP appoints new Administrative Secretary</span>
+                    </h4>
+                    <p>
+                        <span class="si">ශ්‍රීලනිපයේ ප්‍රතිසංවිධානය අරඹමින් නව පාලක ලේකම්වරයෙක් පත් කෙරේ.</span>
+                        <span class="en">Colombo (News 1st): Sanath Wattegedara was appointed the new Administrative Secretary of the Sri Lanka Freedom Party</span>
+                    </p>
+                </div>
+                
+                <a href="https://www.newsfirst.lk/sinhala/2020/11/27/%E0%B7%81%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93%E0%B6%BD%E0%B6%B1%E0%B7%92%E0%B6%B4%E0%B6%BA%E0%B7%9A-%E0%B6%B4%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B6%AD%E0%B7%92%E0%B7%83%E0%B6%82%E0%B7%80%E0%B7%92%E0%B6%B0" target="_blank" rel="noopener noreferrer" class="media-link si">
+                    ලිපිය කියවන්න →
+                </a>
+
+                <a href="https://www.newsfirst.lk/2020/11/27/slfp-appoints-new-administrative-secretary?utm_source=dlvr.it&utm_medium=facebook" target="_blank" rel="noopener noreferrer" class="media-link en">
+                    Read Article →
+                </a>
+            </div>
+
+            <!-- ලිපිය 3 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">ලංකාදීප / 2023.10.23</span>
+                        <span class="en">lankadeepa / 2023.10.23</span>
+                    </div>
+                    <h4>
+                        <span class="si">සජිත් අනුර වර්ජනය කල නායක හමුව</span>
+                        <span class="en">"The leaders' meeting boycotted by Sajith and Anura"</span>
+                    </h4>
+                    <p>
+                        <span class="si">ජනාධිපති මෛත්‍රීපාල සිරිසේන මැතිතුමාගේ ප්‍රධානත්වයෙන් ශ්‍රී ලංකා නිදහස් පක්ෂයේ නිලධාරී මණ්ඩලය රැස්වීමක්.</span>
+                        <span class="en">Sri Lanka Freedom Party (SLFP) executive committee / office bearers meeting under the patronage of President Maithripala Sirisena.</span>
+                    </p>
+                </div>
+                
+                <a href="https://www.lankadeepa.lk/karaliye_kathaabaha/%E0%B7%83%E0%B6%A2%E0%B6%AD-%E0%B6%85%E0%B6%B1%E0%B6%BB-%E0%B7%80%E0%B6%BB%E0%B6%A2%E0%B6%B1%E0%B6%BA-%E0%B6%9A%E0%B7%85-%E0%B6%B1%E0%B6%BA%E0%B6%9A-%E0%B7%84%E0%B6%B8%E0%B7%80/60-641861" target="_blank" rel="noopener noreferrer" class="media-link si">
+                    ලිපිය කියවන්න →
+                </a>
+
+                <a href="https://www.lankadeepa.lk/karaliye_kathaabaha/%E0%B7%83%E0%B6%A2%E0%B6%AD-%E0%B6%85%E0%B6%B1%E0%B6%BB-%E0%B7%80%E0%B6%BB%E0%B6%A2%E0%B6%B1%E0%B6%BA-%E0%B6%9A%E0%B7%85-%E0%B6%B1%E0%B6%BA%E0%B6%9A-%E0%B7%84%E0%B6%B8%E0%B7%80/60-641861" target="_blank" rel="noopener noreferrer" class="media-link en">
+                    Read Article →
+                </a>
+            </div>
+               
+            <!-- ලිපිය 4 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">රජයේ ගැසට් පත්‍රය (No. 2405/50) • 2024 ඔක්තෝබර් 11</span>
+                        <span class="en">Extraordinary Gazette (No. 2405/50) • Oct 11, 2024</span>
+                    </div>
+                    <h4>
+                        <span class="si">පාර්ලිමේන්තු මැතිවරණ නාමයෝජනා — මාතලේ දිස්ත්‍රික්කය</span>
+                        <span class="en">Parliamentary General Election Nominations — Matale District</span>
+                    </h4>
+                    <p>
+                        <span class="si">2024 පාර්ලිමේන්තු මැතිවරණය සඳහා මාතලේ දිස්ත්‍රික්කයෙන් "වත්තේගෙදර සනත් හේමන්ත විමලසූරිය" ලෙස නිල වශයෙන් ඉදිරිපත් වූ බව සඳහන් රජයේ ගැසට් සටහන.</span>
+                        <span class="en">Official gazette record listing Wattegedara Sanath Hemantha Wimalasuriya as a parliamentary candidate for the Matale District in the 2024 General Election.</span>
+                    </p>
+                </div>
+                <a href="http://ads.newswire.lk/gazette/11-oct-2024/2405-50_E.pdf" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">ගැසට් පත්‍රය බලන්න →</span>
+                    <span class="en">View Gazette PDF →</span>
+                </a>
+            </div>
+          
+            <!-- ලිපිය 5 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">The Leader / 2024.04.22</span>
+                        <span class="en">The Leader / 2024.04.22</span>
+                    </div>
+                    <h4>
+                        <span class="si">විජේදාස පත්කරගත් රැස්වීම අනීතිකයි</span>
+                        <span class="en">The meeting convened by Wijedasa is unlawful</span>
+                    </h4>
+                    <p>
+                        <span class="si">2024 අප්‍රේල් මස 21වන දින පෙ.ව.10.00ට ශ්‍රී ලංකා නිදහස් පක්ෂයේ විධායක සභා රැස්වීමක්.</span>
+                        <span class="en">An executive committee meeting of the Sri Lanka Freedom Party (SLFP) on April 21, 2024, at 10:00 a.m</span>
+                    </p>
+                </div>
+                <a href="https://theleader.lk/news/23259-2024-04-22-03-56-24" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">ලිපිය කියවන්න →</span>
+                    <span class="en">Read Article →</span>
+                </a>
+            </div>
+            
+            <!-- ලිපිය 6 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">දිනමිණ / 2013.11.19</span>
+                        <span class="en">Dinamina / 2013.11.19</span>
+                    </div>
+                    <h4>
+                        <span class="si">නිවැරදි මග පෙන්වීම - සමාජ සේවා අමාත්‍යංශයේ වැඩසටහන්</span>
+                        <span class="en">"Proper Guidance: Ministry of Social Services Initiatives"</span>
+                    </h4>
+                    <p>
+                        <span class="si">සමාජ සේවා අමාත්‍යාංශය (එවකට සමාජ සේවා ඇමැති ෆීලික්ස් පෙරේරා මහතා යටතේ) මගින් ජ්‍යෙෂ්ඨ පුරවැසියන් සහ ආබාධ සහිත පුද්ගලයන් වෙනුවෙන් ක්‍රියාත්මක කළ සුබසාධන හා සංවර්ධන වැඩසටහන් පිළිබඳව</span>
+                        <span class="en">Overview: The article highlights welfare and development programmes carried out by the Ministry of Social Services—under the guidance of then Minister Felix Perera—for senior citizens and persons with disabilities, in line with the Mahinda Chinthana policy framework.</span>
+                    </p>
+                </div>
+                
+                <a href="http://archives.dinamina.lk/President2013/art.asp?id=2013/11/19/ppg40_0" target="_blank" rel="noopener noreferrer" class="media-link si">
+                    ලිපිය කියවන්න →
+                </a>
+
+                <a href="http://archives.dinamina.lk/President2013/art.asp?id=2013/11/19/ppg40_0" target="_blank" rel="noopener noreferrer" class="media-link en">
+                    Read Article →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. වීඩියෝ (Videos Section) -->
+    <section id="videos" class="about-bg">
+        <h2 class="section-title">
+            <span class="si">වීඩියෝ සහ ප්‍රවෘත්ති</span>
+            <span class="en">Videos & News</span>
+        </h2>
+        <div class="section-line"></div>
+
+        <div class="grid-3">
+
+            <!-- Video 1 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">සිරස TV • 2020.11.27 • 7.00 PM (28:08)</span>
+                        <span class="en">Sirasa TV • 2020.11.27 • 9.00 PM (25:05)</span>
+                    </div>
+                    <h4>
+                        <span class="si">ශ්‍රීලනිප නව පාලක ලේකම්වරයෙක් පත්කෙරේ.</span>
+                        <span class="en">A new Administrative Secretary appointed for the SLFP</span>
+                    </h4>
+
+                    <div class="video-wrapper si" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/vFc9jWvDAz4?start=1688&autoplay=1&mute=1" title="Sirasa TV News Sinhala" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+
+                    <div class="video-wrapper en" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/EbdRJN9wmfI?start=1505&autoplay=1&mute=1" title="Sirasa TV News English" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <a href="https://www.youtube.com/watch?v=vFc9jWvDAz4&t=1688s" target="_blank" rel="noopener noreferrer" class="media-link si">
+                    නරඹන්න →
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=EbdRJN9wmfI&t=1505s" target="_blank" rel="noopener noreferrer" class="media-link en">
+                    Watch on YouTube →
+                </a>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">හිරු ප්‍රවෘත්ති • 2026.11.06 • 05:58</span>
+                        <span class="en">Hiru News • 2026.11.06 • 05:58</span>
+                    </div>
+                    <h4>
+                        <span class="si">ශ්‍රීලනිප අක්‍රිය පක්ෂයක් - මැතිවරණ කොමිසම</span>
+                        <span class="en">SLFP is an inactive party - Election Commission</span>
+                    </h4>
+                    <div class="video-wrapper" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/8BDv5BgyrnM?start=358" title="Mention of Sanath Wattegedara" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=8BDv5BgyrnM&t=358s" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">නරඹන්න →</span>
+                    <span class="en">Watch on YouTube →</span>
+                </a>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">Sanath Wattegedara • 22:42</span>
+                        <span class="en">Sanath Wattegedara • 22:42</span>
+                    </div>
+                    <h4>
+                        <span class="si">ලක් FM 17 වන සංවත්සර ප්‍රසංගාභිමාන</span>
+                        <span class="en">Lak FM 17th Anniversary Concert Celebration</span>
+                    </h4>
+                    <div class="video-wrapper" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/eR2elaBVTsQ?start=1362" title="17th Anniversary Concert Segment" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=eR2elaBVTsQ&t=1362s" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">නරඹන්න →</span>
+                    <span class="en">Watch on YouTube →</span>
+                </a>
+            </div>
+
+            <!-- Video 4 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">Sanath Wattegedara</span>
+                        <span class="en">Sanath Wattegedara</span>
+                    </div>
+                    <h4>
+                        <span class="si">සිරස මායිම දකින සංස්ථා සභාපතිවරු</span>
+                        <span class="en">Corporation Chairmen Who See the Sirasa Border</span>
+                    </h4>
+                    <div class="video-wrapper" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/v5jOoxJa1i8" title="Corporation Chairmen Who See the Sirasa Border" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=v5jOoxJa1i8" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">නරඹන්න →</span>
+                    <span class="en">Watch on YouTube →</span>
+                </a>
+            </div>
+
+            <!-- Video 5 -->
+            <div class="media-card">
+                <div>
+                    <div class="media-source">
+                        <span class="si">මාධ්‍ය නාලිකාව • දිනය</span>
+                        <span class="en">Media Channel • Date</span>
+                    </div>
+                    <h4>
+                        <span class="si">5 වන වීඩියෝවේ ශීර්ෂය</span>
+                        <span class="en">5th Video Title</span>
+                    </h4>
+                    <div class="video-wrapper" style="margin-top: 12px;">
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_5" title="5th Video" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=VIDEO_ID_5" target="_blank" rel="noopener noreferrer" class="media-link">
+                    <span class="si">නරඹන්න →</span>
+                    <span class="en">Watch on YouTube →</span>
+                </a>
+            </div>
+
+        </div>
+    </section> 
+
+    <!-- 8. සම්බන්ධ වීමට (Contact Section) -->
+    <section id="contact" style="background-color: var(--light-bg);">
+        <div class="contact-box">
+            <h2>
+                <span class="si">සම්බන්ධතා • ශ්‍රී ලංකාව</span>
+                <span class="en">Contact • Sri Lanka</span>
+            </h2>
+            <p>
+                <span class="si">ශ්‍රී ලංකාවේ සංවර්ධනය සහ ජනතා සුබසාධනය වෙනුවෙන් අපි කැප වෙමු.</span>
+                <span class="en">Dedicated to national development and public welfare in Sri Lanka. Reach out to us with your thoughts and proposals.</span>
+            </p>
+            <div class="contact-info">
+                <div><strong><span class="si">දුරකථන:</span><span class="en">Phone:</span></strong> +94 777-____77</div>
+                <div><strong><span class="si">විද්‍යුත් තැපෑල:</span><span class="en">Email:</span></strong> info@sanathwattegedara.lk</div>
+                <div><strong><span class="si">ලිපිනය:</span><span class="en">Location:</span></strong> Kandy / Colombo, Sri Lanka</div>
+            </div>
+            <div style="margin-top: 25px;">
+                <a href="[ඔබේ Facebook Page Link එක]" class="btn" style="background: #1877f2; color: white; margin: 5px;">Facebook Page</a>
+                <a href="[ඔබේ YouTube Channel Link එක]" class="btn" style="background: #ff0000; color: white; margin: 5px;">YouTube Channel</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <span class="si">&copy; 2026 සනත් වත්තේගෙදර • ශ්‍රී ලංකාව. සියලුම හිමිකම් ඇවිරිණි.</span>
+        <span class="en">&copy; 2026 Sanath Wattegedara • Sri Lanka. All Rights Reserved.</span>
+    </footer>
+
+    <!-- JavaScript for Language Switching, Sri Lanka Live Clock, Live Scroller, Songs & Profile Slider -->
+    <script>
+        function setLanguage(lang) {
+            document.body.className = 'lang-' + lang;
+            document.getElementById('btn-si').classList.toggle('active', lang === 'si');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        }
+
+        // 01. Sri Lanka Live Time (Hours & Minutes Only)
+        function updateSriLankaTime() {
+            const now = new Date();
+            const options = {
+                timeZone: 'Asia/Colombo',
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: true
+            };
+            const slTimeString = new Intl.DateTimeFormat('en-US', options).format(now);
+            const clockEl = document.getElementById('sl-clock');
+            if (clockEl) {
+                clockEl.textContent = slTimeString + ' (SLST)';
+            }
+        }
+        updateSriLankaTime();
+        setInterval(updateSriLankaTime, 15000);
+
+        // 02. Live News Scroller Update (Sinhala & English)
+        function updateLiveScroller(lang) {
+            const inputEl = document.getElementById('live-input-' + lang);
+            const scrollerEl = document.getElementById('live-scroller-' + lang);
+            if (!inputEl || !scrollerEl) return;
+
+            const newsText = inputEl.value.trim();
+            if (newsText !== '') {
+                scrollerEl.textContent = '★ ' + newsText + ' ★';
+                inputEl.value = '';
+            }
+        }
+
+        document.getElementById('live-input-si').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') updateLiveScroller('si');
+        });
+        document.getElementById('live-input-en').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') updateLiveScroller('en');
+        });
+
+        // 03. Switch Song in Gee Nirmana Window
+        function changeSongFromDropdown(videoId) {
+            const frame = document.getElementById('song-player-frame');
+            if (frame && videoId) {
+                frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1';
+            }
+        }
+
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.profile-slide');
+
+        setInterval(() => {
+            if (slides.length > 0) {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }
+        }, 3500);
+    </script>
+
+    <script src="updates.js"></script>
+
+</body>
+</html>
