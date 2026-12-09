@@ -23,11 +23,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #0b2545; 
-            --accent-color: #800e13;  
-            --gold-color: #c59b27;
-            --light-bg: #fdfbf7;      
-            --text-dark: #2b2d42;
+            --primary-color: #0b2559;       /* ගැඹුරු නිල් (Royal / Deep Blue) */
+            --accent-color: #2b6cb0;        /* ලා නිල් (Light Blue accent) */
+            --gold-color: #ffd13b;          /* දීප්තිමත් කහ (Bright Yellow) */
+            --light-bg: #eef5ff;            /* ඉතා ලා නිල් පසුබිම (Light Blue background) */
+            --brilliant-white: #ffffff;     /* දීප්තිමත් සුදු (Brilliant White) */
+            --text-dark: #0b2559;           /* පැහැදිලි තද නිල් අකුරු */
         }
 
         * {
@@ -35,6 +36,11 @@
             padding: 0;
             box-sizing: border-box;
             font-family: 'Noto Sans Sinhala', 'Poppins', sans-serif;
+        }
+
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
         }
 
         body {
@@ -51,7 +57,7 @@
         /* Navigation Bar */
         header {
             background-color: var(--primary-color);
-            color: white;
+            color: var(--brilliant-white);
             padding: 15px 5%;
             position: sticky;
             top: 0;
@@ -60,7 +66,7 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            box-shadow: 0 2px 10px rgba(11, 37, 89, 0.22);
             border-bottom: 3px solid var(--gold-color);
         }
 
@@ -68,6 +74,7 @@
             font-size: 1.3rem;
             font-weight: 700;
             letter-spacing: 0.5px;
+            color: var(--brilliant-white);
         }
 
         .logo span {
@@ -82,7 +89,7 @@
         }
 
         nav a {
-            color: #f8f9fa;
+            color: var(--brilliant-white);
             text-decoration: none;
             margin-left: 15px;
             font-size: 0.9rem;
@@ -98,7 +105,7 @@
         .lang-switch {
             display: flex;
             gap: 5px;
-            background: rgba(255,255,255,0.15);
+            background: rgba(255, 255, 255, 0.16);
             padding: 4px;
             border-radius: 6px;
         }
@@ -111,7 +118,7 @@
             font-weight: 600;
             cursor: pointer;
             background: transparent;
-            color: white;
+            color: var(--brilliant-white);
             transition: 0.3s;
         }
 
@@ -125,36 +132,36 @@
             display: inline-flex;
             align-items: center;
             gap: 7px;
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.14);
             border: 1px solid var(--gold-color);
-            color: #ffffff;
+            color: var(--brilliant-white);
             padding: 5px 13px;
             border-radius: 20px;
             font-size: 0.82rem;
             font-weight: 600;
             white-space: nowrap;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
         }
 
         .sl-live-badge .sl-country {
-            color: #f4c430;
+            color: var(--gold-color);
             font-weight: 700;
         }
 
         .sl-live-badge .sl-divider {
-            opacity: 0.5;
+            opacity: 0.6;
         }
 
         #sl-clock {
             font-variant-numeric: tabular-nums;
-            color: #ffffff;
+            color: var(--brilliant-white);
             font-family: 'Poppins', 'Noto Sans Sinhala', sans-serif;
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #4a0e17 0%, #2b080d 100%);
-            color: white;
+            background: linear-gradient(135deg, #0b2559 0%, #1d4ed8 100%);
+            color: var(--brilliant-white);
             padding: 60px 5%;
             display: flex;
             flex-wrap: wrap;
@@ -177,19 +184,20 @@
             font-weight: 700;
             display: inline-block;
             margin-bottom: 15px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
         }
 
         .hero-text h1 {
             font-size: 2.3rem;
             margin-bottom: 10px;
             line-height: 1.2;
+            color: var(--brilliant-white);
         }
 
         .hero-text p {
             font-size: 1.02rem;
             margin-bottom: 20px;
-            color: #f0ebd8;
+            color: var(--brilliant-white);
         }
 
         .btn {
@@ -201,14 +209,15 @@
             font-weight: 700;
             display: inline-block;
             transition: 0.3s;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
         }
 
         .btn:hover {
-            background-color: #d4a373;
+            background-color: var(--brilliant-white);
+            color: var(--primary-color);
         }
 
-        /* Side-by-Side Equal Windows Row (විශේෂ පුවත් වමේ + රතු ලකුණු කළ ස්ථානයේ ගී නිර්මාණ කවුළුව) */
+        /* Side-by-Side Equal Windows Row */
         .hero-widgets-row {
             margin-top: 25px;
             display: grid;
@@ -222,18 +231,18 @@
         .hero-news-container {
             width: 100%;
             max-width: 440px;
-            background: #ffffff;
+            background: var(--brilliant-white);
             border: 2px solid var(--gold-color);
             border-radius: 8px;
             overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            box-shadow: 0 5px 15px rgba(11, 37, 89, 0.28);
             display: flex;
             flex-direction: column;
         }
 
         .news-widget-header {
             background: var(--accent-color);
-            color: white;
+            color: var(--brilliant-white);
             padding: 6px 12px;
             font-size: 0.8rem;
             font-weight: 700;
@@ -246,7 +255,7 @@
             position: relative;
             padding-bottom: 72%;
             height: 0;
-            background: #000000;
+            background: var(--primary-color);
         }
 
         .news-video-frame iframe {
@@ -258,10 +267,10 @@
             border: 0;
         }
 
-        /* Song selector bar inside Gee Nirmana window (compact so height matches News window) */
+        /* Song selector bar inside Gee Nirmana window */
         .song-selector-bar {
-            background: #fdfbf7;
-            border-top: 1px solid #e5e7eb;
+            background: var(--light-bg);
+            border-top: 1px solid var(--accent-color);
             padding: 5px 8px;
             display: flex;
             align-items: center;
@@ -277,8 +286,8 @@
             font-size: 0.78rem;
             font-weight: 600;
             color: var(--primary-color);
-            background: #ffffff;
-            border: 1px solid #cbd5e1;
+            background: var(--brilliant-white);
+            border: 1px solid var(--accent-color);
             border-radius: 4px;
             outline: none;
             cursor: pointer;
@@ -288,25 +297,25 @@
         .full-live-news-bar {
             width: 100%;
             flex-basis: 100%;
-            background: #ffffff;
+            background: var(--brilliant-white);
             color: var(--text-dark);
             border: 2px solid var(--gold-color);
             border-radius: 8px;
             overflow: hidden;
-            box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+            box-shadow: 0 6px 18px rgba(11, 37, 89, 0.25);
             margin-top: 10px;
         }
 
         .live-scroller-row {
             display: flex;
             align-items: center;
-            background: #ffffff;
-            border-bottom: 1px solid #e5e7eb;
+            background: var(--brilliant-white);
+            border-bottom: 1px solid #cfe2ff;
         }
 
         .live-scroller-label {
             background: var(--accent-color);
-            color: #ffffff;
+            color: var(--brilliant-white);
             font-size: 0.82rem;
             font-weight: 700;
             padding: 10px 16px;
@@ -322,7 +331,7 @@
             overflow: hidden;
             white-space: nowrap;
             padding: 9px 14px;
-            background: #ffffff;
+            background: var(--brilliant-white);
         }
 
         .live-scroller-text {
@@ -352,7 +361,7 @@
             align-items: center;
             gap: 10px;
             padding: 8px 14px;
-            background: #f8fafc;
+            background: var(--light-bg);
             flex-wrap: wrap;
         }
 
@@ -360,11 +369,11 @@
             flex: 1;
             min-width: 220px;
             padding: 7px 12px;
-            border: 1px solid #cbd5e1;
+            border: 1px solid var(--accent-color);
             border-radius: 5px;
             font-size: 0.9rem;
             color: var(--text-dark);
-            background: #ffffff;
+            background: var(--brilliant-white);
             outline: none;
         }
 
@@ -374,8 +383,8 @@
 
         .live-news-btn {
             background: var(--primary-color);
-            color: #ffffff;
-            border: none;
+            color: var(--brilliant-white);
+            border: 1px solid var(--gold-color);
             padding: 7px 16px;
             border-radius: 5px;
             font-size: 0.85rem;
@@ -386,13 +395,14 @@
         }
 
         .live-news-btn:hover {
-            background: var(--accent-color);
+            background: var(--gold-color);
+            color: var(--primary-color);
         }
 
-        /* Rotating Profile Picture Slider */
+        /* Rotating Profile Picture Slider (විශාල කළ සැකසුම) */
         .hero-image {
-            flex: 0.85;
-            min-width: 280px;
+            flex: 0.95;
+            min-width: 300px;
             display: flex;
             justify-content: center;
         }
@@ -400,13 +410,13 @@
         .profile-slider {
             position: relative;
             width: 100%;
-            max-width: 570px;
-            height: 570px;
+            max-width: 600px;
+            height: 650px;
             border-radius: 12px;
             border: 4px solid var(--gold-color);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
             overflow: hidden;
-            background: #2b080d;
+            background: var(--primary-color);
         }
 
         .profile-slide {
@@ -416,6 +426,7 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center top;
             opacity: 0;
             transition: opacity 1s ease-in-out;
         }
@@ -445,7 +456,7 @@
         }
 
         .about-bg {
-            background-color: #ffffff;
+            background-color: var(--brilliant-white);
         }
 
         .about-content {
@@ -472,14 +483,14 @@
         }
 
         .manifesto-box {
-            background: #ffffff;
+            background: var(--brilliant-white);
             border-radius: 10px;
             padding: 40px;
             max-width: 1000px;
             margin: 0 auto;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            box-shadow: 0 4px 15px rgba(11, 37, 89, 0.08);
             border-left: 6px solid var(--primary-color);
-            border-top: 1px solid #eee;
+            border-top: 1px solid #cfe2ff;
         }
 
         .manifesto-quote {
@@ -502,7 +513,7 @@
             background: var(--light-bg);
             padding: 25px;
             border-radius: 8px;
-            border: 1px solid #eae0d0;
+            border: 1px solid #93c5fd;
         }
 
         .policy-card h4 {
@@ -518,11 +529,11 @@
         }
 
         .card {
-            background: white;
+            background: var(--brilliant-white);
             border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-            border: 1px solid #eee;
+            box-shadow: 0 4px 15px rgba(11, 37, 89, 0.08);
+            border: 1px solid #cfe2ff;
         }
 
         .card img {
@@ -533,14 +544,14 @@
 
         /* Media Articles Cards */
         .media-card {
-            background: #ffffff;
+            background: var(--brilliant-white);
             padding: 25px;
             border-radius: 10px;
             border-left: 5px solid var(--gold-color);
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-            border-top: 1px solid #eee;
-            border-right: 1px solid #eee;
-            border-bottom: 1px solid #eee;
+            box-shadow: 0 4px 15px rgba(11, 37, 89, 0.08);
+            border-top: 1px solid #cfe2ff;
+            border-right: 1px solid #cfe2ff;
+            border-bottom: 1px solid #cfe2ff;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -591,7 +602,7 @@
             height: 0;
             overflow: hidden;
             border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 15px rgba(11, 37, 89, 0.12);
         }
 
         .video-wrapper iframe {
@@ -605,13 +616,14 @@
 
         .contact-box {
             background-color: var(--primary-color);
-            color: white;
+            color: var(--brilliant-white);
             border-radius: 12px;
             padding: 40px;
             max-width: 800px;
             margin: 0 auto;
             text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 25px rgba(11, 37, 89, 0.25);
+            border: 2px solid var(--gold-color);
         }
 
         .contact-info {
@@ -623,8 +635,8 @@
         }
 
         footer {
-            background-color: #2b080d;
-            color: #adb5bd;
+            background-color: var(--primary-color);
+            color: var(--brilliant-white);
             text-align: center;
             padding: 20px;
             font-size: 0.9rem;
@@ -637,11 +649,12 @@
             .grid-2 { grid-template-columns: 1fr; }
             .hero-widgets-row { grid-template-columns: 1fr; gap: 20px; }
             .hero-news-container { max-width: 100%; }
+            .profile-slider { max-width: 100%; height: 480px; }
         }
     </style>
 </head>
 <body class="lang-si">
-
+	
     <!-- 1. ඉහළ මෙනුව -->
     <header>
         <div class="logo">
